@@ -1,0 +1,114 @@
+/* Genel */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #ffffff;
+  color: #2f4f2f;
+}
+
+/* Başlık */
+header {
+  background-color: #2e8b57;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  background-color: #e9f5ee;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #2e8b57;
+  font-size: 2rem;
+}
+
+.btn {
+  background-color: #2e8b57;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.btn:hover {
+  background-color: #256b45;
+}
+
+/* Hizmet kartları */
+.service-list {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+.card {
+  background: #f9f9f9;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  padding: 1rem;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  padding: 1rem;
+  background: #f4fdf7;
+  border-radius: 10px;
+}
+
+input, select, button {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #2e8b57;
+  color: white;
+  margin-top: 2rem;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  color: #2f4f2f;
+  background-image: url('f8fafdce2216a2c61eadeaf24f3ee963.jpg');
+  background-size: cover;      /* resim ekranı kaplar */
+  background-position: center; /* ortalar */
+  background-attachment: fixed; /* kaydırırken sabit kalır */
+}
